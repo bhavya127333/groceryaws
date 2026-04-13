@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Grocery - Grains</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/grains.css" />
+</head>
+<body class="grains-page-only">
+  <header class="grains-topbar">
+    <div class="grains-brand">Fresh Grocery</div>
+
+    <nav class="grains-nav-links">
+      <a href="/">Home</a>
+      <a href="/fruits">Fruits</a>
+      <a href="/vegetables">Vegetables</a>
+      <a href="/dairy">Dairy</a>
+      <a href="/grains" class="active">Grains</a>
+      <a href="/cart">Cart</a>
+      <a href="/confirmation">Confirmation</a>
+    </nav>
+
+    <div class="grains-topbar-right">
+      <span id="welcome-text"></span>
+      <button id="logout-btn" class="grains-logout-btn hidden" type="button">Logout</button>
+    </div>
+  </header>
+
+  <section class="grains-hero">
+    <div class="grains-hero-overlay">
+      <div class="grains-hero-content">
+        <span class="grains-chip">Staples • Daily • Essential</span>
+        <h1>Premium Grains Collection</h1>
+        <p>Browse rice, bread and staple products in a cleaner and more professional layout.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="grains-main">
+    <section class="grains-intro-card">
+      <div class="grains-intro-left">
+        <h2>Essential Grains for Every Home</h2>
+        <p>Shop grain and staple products with better structure, cleaner sections and premium product cards.</p>
+      </div>
+
+      <div class="grains-intro-right">
+        <div class="grains-mini-box">
+          <h3>Better layout</h3>
+          <p>Focused browsing, cleaner sections and improved product presentation.</p>
+        </div>
+        <div class="grains-mini-box">
+          <h3>Easy shopping</h3>
+          <p>Search, browse and add products with a smoother experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="grains-products-section">
+      <div class="grains-section-header">
+        <div>
+          <h2>Grains Products</h2>
+          <p>Search and add your grain essentials to cart.</p>
+        </div>
+
+        <div class="grains-search-wrap">
+          <input type="text" id="search-input" placeholder="Search grains..." />
+        </div>
+      </div>
+
+      <div id="product-list" class="grains-product-list"></div>
+    </section>
+  </main>
+
+  <footer class="grains-footer">
+    <p>Fresh Grocery Delivery App</p>
+  </footer>
+
+  <script src="/app.js"></script>
+  <script>fetchProducts("Grains");</script>
+</body>
+</html>

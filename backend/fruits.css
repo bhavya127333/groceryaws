@@ -1,0 +1,339 @@
+.fruits-page-only {
+  background: linear-gradient(180deg, #fff9f4 0%, #fffdf9 100%);
+  color: #1f2937;
+}
+
+/* NAVBAR */
+.fruits-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(18, 102, 49, 0.96);
+  backdrop-filter: blur(10px);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 28px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  gap: 18px;
+}
+
+.fruits-brand {
+  font-size: 1.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.fruits-nav-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.fruits-nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 12px;
+  transition: 0.25s ease;
+}
+
+.fruits-nav-links a:hover,
+.fruits-nav-links a.active {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.fruits-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.fruits-logout-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* HERO */
+.fruits-hero {
+  min-height: 52vh;
+  background: url("/images/fruitsbg.jpg") center center / cover no-repeat;
+  position: relative;
+}
+
+.fruits-hero-overlay {
+  min-height: 52vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.52), rgba(0, 0, 0, 0.30));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+}
+
+.fruits-hero-content {
+  max-width: 900px;
+  text-align: center;
+  color: white;
+  padding: 34px 28px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(7px);
+}
+
+.fruits-chip {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+.fruits-hero-content h1 {
+  font-size: 3.5rem;
+  line-height: 1.12;
+  margin-bottom: 16px;
+  font-weight: 800;
+}
+
+.fruits-hero-content p {
+  font-size: 1.14rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* MAIN */
+.fruits-main {
+  width: 92%;
+  max-width: 1280px;
+  margin: -55px auto 36px auto;
+  position: relative;
+  z-index: 10;
+  display: grid;
+  gap: 24px;
+}
+
+/* INTRO CARD */
+.fruits-intro-card {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.97);
+  border: 1px solid #f0e7dc;
+  border-radius: 26px;
+  padding: 28px;
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.08);
+}
+
+.fruits-intro-left h2 {
+  font-size: 2.2rem;
+  color: #14532d;
+  margin-bottom: 10px;
+}
+
+.fruits-intro-left p {
+  color: #6b7280;
+  font-size: 1rem;
+  max-width: 680px;
+}
+
+.fruits-intro-right {
+  display: grid;
+  gap: 14px;
+}
+
+.fruits-mini-box {
+  background: linear-gradient(180deg, #fffaf5 0%, #fffefe 100%);
+  border: 1px solid #f1e6d7;
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.fruits-mini-box h3 {
+  color: #14532d;
+  margin-bottom: 6px;
+  font-size: 1.05rem;
+}
+
+.fruits-mini-box p {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* PRODUCT SECTION */
+.fruits-products-section {
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid #efe7dd;
+  border-radius: 26px;
+  padding: 30px;
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.08);
+}
+
+.fruits-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.fruits-section-header h2 {
+  font-size: 2rem;
+  color: #14532d;
+  margin-bottom: 4px;
+}
+
+.fruits-section-header p {
+  color: #6b7280;
+}
+
+.fruits-search-wrap {
+  min-width: 300px;
+}
+
+.fruits-search-wrap input {
+  width: 100%;
+  padding: 15px 18px;
+  border: 1px solid #e6ddd2;
+  border-radius: 16px;
+  font-size: 16px;
+  outline: none;
+  background: #fff;
+  transition: 0.2s ease;
+}
+
+.fruits-search-wrap input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+.fruits-product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+/* This styles the cards rendered by app.js inside this page only */
+.fruits-page-only .product-card {
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid #ece7df;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+  transition: 0.25s ease;
+}
+
+.fruits-page-only .product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 34px rgba(15, 23, 42, 0.10);
+}
+
+.fruits-page-only .product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.fruits-page-only .product-info {
+  padding: 20px;
+}
+
+.fruits-page-only .product-info h3 {
+  color: #14532d;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.fruits-page-only .product-info p {
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.fruits-page-only .product-info button {
+  width: 100%;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #4f8cff);
+  color: white;
+  padding: 12px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  margin-top: 12px;
+  transition: 0.25s ease;
+}
+
+.fruits-page-only .product-info button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.18);
+}
+
+.fruits-footer {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .fruits-intro-card {
+    grid-template-columns: 1fr;
+  }
+
+  .fruits-hero-content h1 {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .fruits-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .fruits-nav-links {
+    width: 100%;
+  }
+
+  .fruits-hero,
+  .fruits-hero-overlay {
+    min-height: 44vh;
+  }
+
+  .fruits-hero-content {
+    padding: 24px 18px;
+  }
+
+  .fruits-hero-content h1 {
+    font-size: 2.1rem;
+  }
+
+  .fruits-hero-content p {
+    font-size: 1rem;
+  }
+
+  .fruits-main {
+    margin-top: -28px;
+  }
+
+  .fruits-intro-card,
+  .fruits-products-section {
+    padding: 22px;
+  }
+
+  .fruits-search-wrap {
+    min-width: 100%;
+    width: 100%;
+  }
+}

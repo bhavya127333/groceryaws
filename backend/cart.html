@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Grocery - Cart</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/cart.css" />
+</head>
+<body class="cart-page-only">
+  <header class="cart-topbar">
+    <div class="cart-brand">Fresh Grocery</div>
+
+    <nav class="cart-nav-links">
+      <a href="/">Home</a>
+      <a href="/fruits">Fruits</a>
+      <a href="/vegetables">Vegetables</a>
+      <a href="/dairy">Dairy</a>
+      <a href="/grains">Grains</a>
+      <a href="/cart" class="active">Cart</a>
+      <a href="/confirmation">Confirmation</a>
+    </nav>
+
+    <div class="cart-topbar-right">
+      <span id="welcome-text"></span>
+      <button id="logout-btn" class="cart-logout-btn hidden" type="button">Logout</button>
+    </div>
+  </header>
+
+  <section class="cart-hero">
+    <div class="cart-hero-overlay">
+      <div class="cart-hero-content">
+        <span class="cart-chip">Review • Checkout • Confirm</span>
+        <h1>Your Shopping Cart</h1>
+        <p>Review your selected items, add delivery details and place your order smoothly.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="cart-main">
+    <section class="cart-layout-wrap">
+      <div class="cart-items-box">
+        <h2>Cart Items</h2>
+        <div id="cart-items"></div>
+      </div>
+
+      <div class="cart-summary-box">
+        <h2>Checkout Details</h2>
+        <div id="cart-summary"></div>
+
+        <form id="order-form" class="cart-order-form">
+          <div class="cart-form-group">
+            <label for="customerName">Customer Name</label>
+            <input type="text" id="customerName" required />
+          </div>
+
+          <div class="cart-form-group">
+            <label for="phone">Phone</label>
+            <input type="text" id="phone" required />
+          </div>
+
+          <div class="cart-form-group">
+            <label for="address">Address</label>
+            <textarea id="address" required></textarea>
+          </div>
+
+          <div class="cart-form-group">
+            <label for="landmark">Landmark</label>
+            <input type="text" id="landmark" />
+          </div>
+
+          <div class="cart-form-group">
+            <label for="pincode">Pincode</label>
+            <input type="text" id="pincode" required />
+          </div>
+
+          <div class="cart-form-group">
+            <label for="paymentMethod">Payment Method</label>
+            <select id="paymentMethod" required>
+              <option value="">Select payment method</option>
+              <option value="COD">Cash on Delivery</option>
+              <option value="UPI">UPI</option>
+              <option value="Card">Card</option>
+            </select>
+          </div>
+
+          <button type="submit" class="cart-place-order-btn">Place Order</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cart-footer">
+    <p>Fresh Grocery Delivery App</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

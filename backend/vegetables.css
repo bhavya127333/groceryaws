@@ -1,0 +1,277 @@
+.vegetables-page-only {
+  background: linear-gradient(180deg, #f5fff4 0%, #fcfffc 100%);
+  color: #1f2937;
+}
+
+.vegetables-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(18, 102, 49, 0.96);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 28px;
+  gap: 18px;
+}
+
+.vegetables-brand {
+  font-size: 1.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.vegetables-nav-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.vegetables-nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+
+.vegetables-nav-links a:hover,
+.vegetables-nav-links a.active {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.vegetables-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.vegetables-logout-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.vegetables-hero {
+  min-height: 52vh;
+  background: url("/images/vegetablesbg.jpg") center center / cover no-repeat;
+}
+
+.vegetables-hero-overlay {
+  min-height: 52vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.52), rgba(0, 0, 0, 0.30));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+}
+
+.vegetables-hero-content {
+  max-width: 900px;
+  text-align: center;
+  color: white;
+  padding: 34px 28px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(7px);
+}
+
+.vegetables-chip {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.vegetables-hero-content h1 {
+  font-size: 3.5rem;
+  line-height: 1.12;
+  margin-bottom: 16px;
+  font-weight: 800;
+}
+
+.vegetables-hero-content p {
+  font-size: 1.14rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.vegetables-main {
+  width: 92%;
+  max-width: 1280px;
+  margin: -55px auto 36px auto;
+  position: relative;
+  z-index: 10;
+  display: grid;
+  gap: 24px;
+}
+
+.vegetables-intro-card {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.97);
+  border: 1px solid #e2f0de;
+  border-radius: 26px;
+  padding: 28px;
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.08);
+}
+
+.vegetables-intro-left h2 {
+  font-size: 2.2rem;
+  color: #14532d;
+  margin-bottom: 10px;
+}
+
+.vegetables-intro-left p,
+.vegetables-mini-box p,
+.vegetables-section-header p {
+  color: #6b7280;
+}
+
+.vegetables-intro-right {
+  display: grid;
+  gap: 14px;
+}
+
+.vegetables-mini-box {
+  background: linear-gradient(180deg, #f7fff5 0%, #ffffff 100%);
+  border: 1px solid #dff0dc;
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.vegetables-mini-box h3 {
+  color: #14532d;
+  margin-bottom: 6px;
+}
+
+.vegetables-products-section {
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid #e2f0de;
+  border-radius: 26px;
+  padding: 30px;
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.08);
+}
+
+.vegetables-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.vegetables-section-header h2 {
+  font-size: 2rem;
+  color: #14532d;
+}
+
+.vegetables-search-wrap {
+  min-width: 300px;
+}
+
+.vegetables-search-wrap input {
+  width: 100%;
+  padding: 15px 18px;
+  border: 1px solid #d7e7d3;
+  border-radius: 16px;
+  font-size: 16px;
+  outline: none;
+}
+
+.vegetables-product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.vegetables-page-only .product-card {
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid #e3eee0;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.vegetables-page-only .product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.vegetables-page-only .product-info {
+  padding: 20px;
+}
+
+.vegetables-page-only .product-info h3 {
+  color: #14532d;
+  margin-bottom: 8px;
+}
+
+.vegetables-page-only .product-info p {
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.vegetables-page-only .product-info button {
+  width: 100%;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #4f8cff);
+  color: white;
+  padding: 12px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.vegetables-footer {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+
+@media (max-width: 1024px) {
+  .vegetables-intro-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .vegetables-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .vegetables-nav-links {
+    width: 100%;
+  }
+
+  .vegetables-hero-content h1 {
+    font-size: 2.1rem;
+  }
+
+  .vegetables-main {
+    margin-top: -28px;
+  }
+
+  .vegetables-intro-card,
+  .vegetables-products-section {
+    padding: 22px;
+  }
+
+  .vegetables-search-wrap {
+    min-width: 100%;
+    width: 100%;
+  }
+}

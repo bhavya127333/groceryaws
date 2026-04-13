@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Grocery - Vegetables</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/vegetables.css" />
+</head>
+<body class="vegetables-page-only">
+  <header class="vegetables-topbar">
+    <div class="vegetables-brand">Fresh Grocery</div>
+
+    <nav class="vegetables-nav-links">
+      <a href="/">Home</a>
+      <a href="/fruits">Fruits</a>
+      <a href="/vegetables" class="active">Vegetables</a>
+      <a href="/dairy">Dairy</a>
+      <a href="/grains">Grains</a>
+      <a href="/cart">Cart</a>
+      <a href="/confirmation">Confirmation</a>
+    </nav>
+
+    <div class="vegetables-topbar-right">
+      <span id="welcome-text"></span>
+      <button id="logout-btn" class="vegetables-logout-btn hidden" type="button">Logout</button>
+    </div>
+  </header>
+
+  <section class="vegetables-hero">
+    <div class="vegetables-hero-overlay">
+      <div class="vegetables-hero-content">
+        <span class="vegetables-chip">Fresh • Green • Healthy</span>
+        <h1>Premium Vegetables Collection</h1>
+        <p>Browse farm-fresh vegetables in a clean and professional shopping layout.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="vegetables-main">
+    <section class="vegetables-intro-card">
+      <div class="vegetables-intro-left">
+        <h2>Healthy Vegetables for Everyday Cooking</h2>
+        <p>Explore fresh vegetables with a better page layout, focused browsing and cleaner product cards.</p>
+      </div>
+
+      <div class="vegetables-intro-right">
+        <div class="vegetables-mini-box">
+          <h3>Better browsing</h3>
+          <p>Focused page experience with less clutter and quicker actions.</p>
+        </div>
+        <div class="vegetables-mini-box">
+          <h3>Neat display</h3>
+          <p>Balanced design, better spacing and premium product cards.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="vegetables-products-section">
+      <div class="vegetables-section-header">
+        <div>
+          <h2>Vegetables Products</h2>
+          <p>Search and add your favorite vegetables to cart.</p>
+        </div>
+
+        <div class="vegetables-search-wrap">
+          <input type="text" id="search-input" placeholder="Search vegetables..." />
+        </div>
+      </div>
+
+      <div id="product-list" class="vegetables-product-list"></div>
+    </section>
+  </main>
+
+  <footer class="vegetables-footer">
+    <p>Fresh Grocery Delivery App</p>
+  </footer>
+
+  <script src="/app.js"></script>
+  <script>fetchProducts("Vegetables");</script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+.dairy-page-only {
+  background: linear-gradient(180deg, #f6fbff 0%, #ffffff 100%);
+  color: #1f2937;
+}
+
+.dairy-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(18, 102, 49, 0.96);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 28px;
+  gap: 18px;
+}
+
+.dairy-brand {
+  font-size: 1.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.dairy-nav-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dairy-nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+
+.dairy-nav-links a:hover,
+.dairy-nav-links a.active {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.dairy-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dairy-logout-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dairy-hero {
+  min-height: 52vh;
+  background: url("/images/dairybg.jpg") center center / cover no-repeat;
+}
+
+.dairy-hero-overlay {
+  min-height: 52vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.52), rgba(0, 0, 0, 0.30));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+}
+
+.dairy-hero-content {
+  max-width: 900px;
+  text-align: center;
+  color: white;
+  padding: 34px 28px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(7px);
+}
+
+.dairy-chip {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.dairy-hero-content h1 {
+  font-size: 3.5rem;
+  line-height: 1.12;
+  margin-bottom: 16px;
+  font-weight: 800;
+}
+
+.dairy-hero-content p {
+  font-size: 1.14rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.dairy-main {
+  width: 92%;
+  max-width: 1280px;
+  margin: -55px auto 36px auto;
+  position: relative;
+  z-index: 10;
+  display: grid;
+  gap: 24px;
+}
+
+.dairy-intro-card {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.97);
+  border: 1px solid #ddeaf8;
+  border-radius: 26px;
+  padding: 28px;
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.08);
+}
+
+.dairy-intro-left h2 {
+  font-size: 2.2rem;
+  color: #14532d;
+  margin-bottom: 10px;
+}
+
+.dairy-intro-left p,
+.dairy-mini-box p,
+.dairy-section-header p {
+  color: #6b7280;
+}
+
+.dairy-intro-right {
+  display: grid;
+  gap: 14px;
+}
+
+.dairy-mini-box {
+  background: linear-gradient(180deg, #f7fbff 0%, #ffffff 100%);
+  border: 1px solid #ddeaf8;
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.dairy-mini-box h3 {
+  color: #14532d;
+  margin-bottom: 6px;
+}
+
+.dairy-products-section {
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid #ddeaf8;
+  border-radius: 26px;
+  padding: 30px;
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.08);
+}
+
+.dairy-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.dairy-section-header h2 {
+  font-size: 2rem;
+  color: #14532d;
+}
+
+.dairy-search-wrap {
+  min-width: 300px;
+}
+
+.dairy-search-wrap input {
+  width: 100%;
+  padding: 15px 18px;
+  border: 1px solid #d7e5f4;
+  border-radius: 16px;
+  font-size: 16px;
+  outline: none;
+}
+
+.dairy-product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.dairy-page-only .product-card {
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid #e1eaf5;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.dairy-page-only .product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.dairy-page-only .product-info {
+  padding: 20px;
+}
+
+.dairy-page-only .product-info h3 {
+  color: #14532d;
+  margin-bottom: 8px;
+}
+
+.dairy-page-only .product-info p {
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.dairy-page-only .product-info button {
+  width: 100%;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #4f8cff);
+  color: white;
+  padding: 12px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.dairy-footer {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+
+@media (max-width: 1024px) {
+  .dairy-intro-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .dairy-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dairy-nav-links {
+    width: 100%;
+  }
+
+  .dairy-hero-content h1 {
+    font-size: 2.1rem;
+  }
+
+  .dairy-main {
+    margin-top: -28px;
+  }
+
+  .dairy-intro-card,
+  .dairy-products-section {
+    padding: 22px;
+  }
+
+  .dairy-search-wrap {
+    min-width: 100%;
+    width: 100%;
+  }
+}

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Grocery Home</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/home.css" />
+</head>
+<body class="page-home-only">
+  <header class="home-topbar">
+    <div class="home-brand">Fresh Grocery</div>
+
+    <nav class="home-nav-links">
+      <a href="/" class="active">Home</a>
+      <a href="/fruits">Fruits</a>
+      <a href="/vegetables">Vegetables</a>
+      <a href="/dairy">Dairy</a>
+      <a href="/grains">Grains</a>
+      <a href="/cart">Cart</a>
+      <a href="/confirmation">Confirmation</a>
+    </nav>
+
+    <div class="home-topbar-right">
+      <span id="welcome-text"></span>
+      <button id="logout-btn" class="home-logout-btn hidden" type="button">Logout</button>
+    </div>
+  </header>
+
+  <section class="home-hero">
+    <div class="home-hero-overlay">
+      <div class="home-hero-box">
+        <span class="home-hero-chip">Fresh • Fast • Reliable</span>
+        <h1>Fresh Groceries Delivered to Your Doorstep</h1>
+        <p>
+          Shop premium fruits, vegetables, dairy and grains with a clean,
+          elegant and smooth grocery shopping experience.
+        </p>
+
+        <div class="home-hero-btns">
+          <a href="/fruits" class="home-primary-link">Start Shopping</a>
+          <a href="/cart" class="home-secondary-link">View Cart</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="home-main">
+    <section class="home-auth-section">
+      <div class="home-left-panel">
+        <h2>Welcome to Fresh Grocery</h2>
+        <p>
+          Enjoy category-based shopping, dedicated product pages, an easy cart
+          flow, and a smoother checkout experience.
+        </p>
+
+        <div class="home-feature-grid">
+          <div class="home-feature-card">
+            <h3>Fresh Products</h3>
+            <p>Daily grocery essentials arranged clearly for easy shopping.</p>
+          </div>
+
+          <div class="home-feature-card">
+            <h3>Simple Checkout</h3>
+            <p>Move from browsing to cart and confirmation without confusion.</p>
+          </div>
+
+          <div class="home-feature-card">
+            <h3>Professional Design</h3>
+            <p>Premium home page with better spacing and cleaner sections.</p>
+          </div>
+
+          <div class="home-feature-card">
+            <h3>Fast Access</h3>
+            <p>Jump directly into fruits, vegetables, dairy or grains pages.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-right-panel">
+        <div class="home-auth-header">
+          <h2>Account Access</h2>
+          <p>Login or create your account to continue shopping.</p>
+        </div>
+
+        <div class="home-auth-tabs">
+          <button id="show-login" class="active" type="button">Login</button>
+          <button id="show-register" type="button">Register</button>
+        </div>
+
+        <form id="login-form" class="home-auth-form">
+          <h3>Login</h3>
+
+          <div class="home-form-group">
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" placeholder="Enter your email" required />
+          </div>
+
+          <div class="home-form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" placeholder="Enter your password" required />
+          </div>
+
+          <button type="submit" class="home-primary-btn">Login</button>
+        </form>
+
+        <form id="register-form" class="home-auth-form hidden">
+          <h3>Create Account</h3>
+
+          <div class="home-form-group">
+            <label for="register-name">Full Name</label>
+            <input type="text" id="register-name" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="home-form-group">
+            <label for="register-email">Email</label>
+            <input type="email" id="register-email" placeholder="Enter your email" required />
+          </div>
+
+          <div class="home-form-group">
+            <label for="register-phone">Phone Number</label>
+            <input type="text" id="register-phone" placeholder="Enter your 10-digit phone number" required />
+          </div>
+
+          <div class="home-form-group">
+            <label for="register-password">Password</label>
+            <input type="password" id="register-password" placeholder="Create your password" required />
+          </div>
+
+          <button type="submit" class="home-primary-btn">Create Account</button>
+        </form>
+
+        <div id="auth-message" class="home-message-box"></div>
+        <div id="logged-user" class="home-logged-user hidden"></div>
+      </div>
+    </section>
+
+    <section class="home-category-section">
+      <div class="home-section-title">
+        <h2>Shop by Category</h2>
+        <p>Choose what you need and continue shopping with a better experience.</p>
+      </div>
+
+      <div class="home-category-grid">
+        <div class="home-category-card">
+          <img src="/images/fruitsbg.jpg" alt="Fruits" />
+          <div class="home-category-content">
+            <h3>Fruits</h3>
+            <p>Fresh apples, bananas and fruit essentials.</p>
+            <a href="/fruits" class="home-card-btn">Explore Fruits</a>
+          </div>
+        </div>
+
+        <div class="home-category-card">
+          <img src="/images/vegetablesbg.jpg" alt="Vegetables" />
+          <div class="home-category-content">
+            <h3>Vegetables</h3>
+            <p>Green, fresh and daily cooking vegetables.</p>
+            <a href="/vegetables" class="home-card-btn">Explore Vegetables</a>
+          </div>
+        </div>
+
+        <div class="home-category-card">
+          <img src="/images/dairybg.jpg" alt="Dairy" />
+          <div class="home-category-content">
+            <h3>Dairy</h3>
+            <p>Milk and dairy products for everyday use.</p>
+            <a href="/dairy" class="home-card-btn">Explore Dairy</a>
+          </div>
+        </div>
+
+        <div class="home-category-card">
+          <img src="/images/grainsbg.jpg" alt="Grains" />
+          <div class="home-category-content">
+            <h3>Grains</h3>
+            <p>Rice, bread and grain essentials in one place.</p>
+            <a href="/grains" class="home-card-btn">Explore Grains</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="home-footer">
+    <p>Fresh Grocery Delivery App</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
